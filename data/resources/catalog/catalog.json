@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-21T12:42:38Z",
+  "generated_at": "2026-11-29T13:27:29Z",
   "collections": [
     {
       "title": "Rolling releases",
@@ -1978,13 +1978,6 @@
           "credit": "Eli Fouts",
           "license": "GPL-3.0",
           "caption": "Translucent floating windows"
-        },
-        {
-          "url": "https://ml4w.com/os/screen-217-2.jpg",
-          "page": "https://github.com/mylinuxforwork/dotfiles",
-          "credit": "Stephan Raabe (ML4W)",
-          "license": "GPL-3.0",
-          "caption": "Launcher and wallpaper picker"
         },
         {
           "url": "https://raw.githubusercontent.com/linkfrg/dotfiles/9d1e780d5c5fd6067bd3ce6d7cbdccd196afbd72/.github/assets/main.png",
